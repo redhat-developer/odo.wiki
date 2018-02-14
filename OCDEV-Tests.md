@@ -33,4 +33,14 @@ From the use case document
 
 Then in a second time, we can look at having specific e2e test for the getting started sequence.
 
+# Tests on different OpenShift
+We should be testing `ocdev` on all OpenShift flavors (by priorities):
+- minishift/cdk
+- OSO Starter 
+- OCP
+- OSO Pro
+- OCD
+
+We will also need to define a strategy on how we make `ocdev` compatible with the different versions of OpenShift.
+
  
