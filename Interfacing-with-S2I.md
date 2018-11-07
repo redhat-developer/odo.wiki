@@ -11,4 +11,4 @@ The directory where source code should be placed. The default destination is `/t
  
 
 #### `com.redhat.deployments-dir` and `org.jboss.deployments-dir`
-Where compiled artifacts are stored. There is no standart for this. Some images are using  `com.redhat.deployments-dir` some `com.jboss.deployments-dir`, some has both.
+Where compiled artifacts are stored. There is no standard label for this functionality. Some images are using  `com.redhat.deployments-dir` some `com.jboss.deployments-dir`, some have both.
