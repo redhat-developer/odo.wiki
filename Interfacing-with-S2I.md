@@ -4,7 +4,7 @@
 
 ### Labels that odo should use:
 #### `io.openshift.s2i.scripts-url`
-Path where `assemble` and `run`scripts are.
+Path where `assemble` and `run`scripts are located.
 
 #### `io.openshift.s2i.destination`
 The directory where source code should be placed. The default destination is `/tmp`
