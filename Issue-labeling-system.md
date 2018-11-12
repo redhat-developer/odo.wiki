@@ -1,6 +1,8 @@
 # Issue labeling system
 
 ## state
+Simple issue lifecycle. If the issue has no `state` label it means that it is in backlog and analysis haven't started yet.
+
 - **state/In Analysis**
 The issue is actively being analyzed. Not everything has been properly defined yet. It is not clear how it should be implemented.
 
