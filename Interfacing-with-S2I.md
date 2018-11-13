@@ -1,14 +1,13 @@
 
 ### Labels currently used:
- none
 
-### Labels that odo should use:
 #### `io.openshift.s2i.scripts-url`
 Path where `assemble` and `run`scripts are located.
 
 #### `io.openshift.s2i.destination`
 The directory where source code should be placed. The default destination is `/tmp`
  
+### Labels that odo should use:
 
 #### `com.redhat.deployments-dir` and `org.jboss.deployments-dir`
 Where compiled artifacts are stored. There is no standard label for this functionality. Some images are using  `com.redhat.deployments-dir` some `com.jboss.deployments-dir`, some have both.
