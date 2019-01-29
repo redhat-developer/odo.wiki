@@ -1,4 +1,7 @@
 # Issue labeling system
+TODO:
+   - kind/epic
+   - kind/task
 
 ## state
 Simple issue lifecycle. If the issue has no `state` label it means that it is in project backlog and analysis haven't started yet.
