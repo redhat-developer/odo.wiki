@@ -19,7 +19,7 @@
 
 
 
-#### odo assemble wrapper 
+### odo assemble wrapper 
 
 - Some images are copying build artifact to a different directory. 
    Most of the java based builder images do that. They use /deployment dir. Once assemble builds the jar file, it MOVES it to the /deployment.
