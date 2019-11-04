@@ -7,5 +7,7 @@ Designated release managers for each odo version:
 - v1.0.0-beta5: @cdrage
 - v1.0.0-beta6: @dharmit
 - v1.0.0-beta7: @amitkrout
+- v1.0.0: @mohammedzee1000
+- v1.0.1: @cdrage
 
 (actual version number might change)
