@@ -1,7 +1,5 @@
 # Issue labeling system
-TODO:
-   - kind/epic
-   - kind/task
+Work In Progress
 
 ## state
 Simple issue lifecycle. If the issue has no `state` label it means that it is in project backlog and analysis haven't started yet.
@@ -15,15 +13,14 @@ The issue is actively being analyzed. Not everything has been properly defined y
 - **state/Ready**
 The issue has been fleshed out. All required information is there, and all necessary design decisions have been made. Implementation work can start.
 
-## size
-Size is not just estimation on how much time the task will take to finish, but also on how much risk in involved in it. Risk can be in form of not finishing it in time, or risk in form of breaking existing functionalities and introducing new bugs.
- 
- - **size/S** Small straightforward change. No risk. 
- - **size/XL** Large and complex task requiring almost the whole sprint. It is a big risk.
- - **size/L** Larger, more complex task. Multiple days of coding, but finished within a sprint. Some risk. 
- - **size/XS** Tiny, just a few lines. For example updating messages without changing logic. No risk.
- - **size/M** At least a full day of coding (not more than a week). Straightforward. Almost no risk. 
- - **size/XXL** Huge. More than a sprint. This is more like an epic.
+## points
+ - **points/1** 
+ - **points/2** 
+ - **points/3** 
+ - **points/5** 
+ - **points/8** 
+ - **points/13** 
+ - **points/21** 
 
 
 ## priority
