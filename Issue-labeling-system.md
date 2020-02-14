@@ -7,11 +7,11 @@ Simple issue lifecycle. If the issue has no `state` label it means that it is in
 
 ([drawing source](https://docs.google.com/drawings/d/1g9lVn2zyPbwA-ZcDvluCa-Vlc9uBgkzLAL6ewy4gD7I/edit?usp=sharing))
 
-- **state/In Analysis**
+- **triage/needs-information**
 The issue is actively being analyzed. Not everything has been properly defined yet. It is not clear how it should be implemented.
 
-- **state/Ready**
-The issue has been fleshed out. All required information is there, and all necessary design decisions have been made. Implementation work can start.
+- **triage/ready**
+The issue has been fleshed out. All the required information is there, and all the necessary design decisions have been made. Implementation work can start.
 
 ## points
  - **points/1** 
