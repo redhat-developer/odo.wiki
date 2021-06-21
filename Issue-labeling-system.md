@@ -1,4 +1,3 @@
-# Issue labelling system
 This document describes how the project makes use of different labels and what they mean.
 
 ## Kind
