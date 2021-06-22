@@ -13,18 +13,6 @@ Milestones are set to track odo versions (both major and minor). We generally ad
 
 We also have labels for each milestone (`milestone/2.3`, `milestone/2.4`, etc.) These labels are generously applied to all Epics, User Stories, Tasks, Bugs, Documentation, and any other kind of issues to have more detailed information about what needs to be done to achieve the goal tracked by the milestone. Example milestone label - [`milestone/2.3`](https://github.com/openshift/odo/issues?q=is%3Aopen+is%3Aissue+label%3Amilestone%2F2.3). This information is helpful for the odo community to help with what's immediately important in terms of feature, bug fix, etc.
 
-## Triage
-If the issue has no `triage` label, it means that it is in project backlog and analysis hasn't started yet.
-![](https://docs.google.com/drawings/d/e/2PACX-1vQNa3tXKdAzbZiGD_MPZa7wfni1D2Ra72jilPRYZ5_ixeffnc8bGGdb90ru8w1j0x4yF-X1iSkxbOKH/pub?w=1291&h=687)
-
-([drawing source](https://docs.google.com/drawings/d/1g9lVn2zyPbwA-ZcDvluCa-Vlc9uBgkzLAL6ewy4gD7I/edit?usp=sharing))
-
-- **triage/needs-information**
-The issue is actively being analyzed. Not everything has been properly defined yet. It is not clear how it should be implemented.
-
-- **triage/ready**
-The issue has been fleshed out. All the required information is there, and all the necessary design decisions have been made. Implementation work can start.
-
 ## points
 1 point = 1 human day. Currently, we have below labels for points:
  - **points/1** 
