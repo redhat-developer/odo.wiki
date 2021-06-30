@@ -4,7 +4,7 @@ This document describes how the project makes use of different labels and what t
 A `kind/*` label helps distinguish among the different kinds of issues:
 * `kind/epic` - An Epic is a high level description of the desired functionality
 * `kind/user-story` - An Epic is broken down into various User Stories. A User Story helps explain the feature from an odo user's point of view. It can have multiple Acceptance Criteria.
-* `kind/task` - Each Acceptance Criteria of a User Story is broken down into an issue of its own called tasks.
+* `kind/task` - Each Acceptance Criteria of a User Story is broken down into an issue of its own called tasks. The only exception to breaking a User Story down into Tasks is when the User Story is small enough to not have only one criterion.
 * `kind/bug` - A bug is a defect in the tooling that needs to be fixed as soon as possible.
 * `kind/documentation` - An issue for adding/removing/modifying the content from [odo's website](https://odo.dev).
 
