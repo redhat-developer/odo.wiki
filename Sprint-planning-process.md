@@ -9,6 +9,7 @@
 
 ## Planning calls:
 - Monday call - Preparation and Issue Triage
+  - Board for the last sprint is reviewed, incomplete tasks are either moved to the next sprint or put back to the backlog.
 - Wednesday - Sprint Planning Part 1 (QE)
 - Thursday - Sprint Planning Part 2 (Dev)
 
