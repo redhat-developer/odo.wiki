@@ -1,0 +1,1 @@
+- Each issue that is put into "To Do" column needs to have a clear definition of the work that needs to be done.
