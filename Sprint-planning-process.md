@@ -15,4 +15,5 @@
 
 ## Sprint planning poker (task sizing)
 - 1 point represents 1 working day
+- Sizing should happen before the issue is assigned
 
