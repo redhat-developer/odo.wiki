@@ -11,7 +11,10 @@
 
 - 1 point represents 1 working day
 - Sizing should happen before the issue is assigned
-
+- Things to consider while pointing an issue:
+  - Code work
+  - Tests (Integration and unit)
+  - Documentation
 
 ## Planning calls
 
