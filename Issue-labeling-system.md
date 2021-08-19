@@ -13,7 +13,7 @@ A `kind/*` label helps distinguish among the different kinds of issues:
 
 Apart from issues, the use of one of the above 5 labels[kind/bug -> kind/testing] in PRs is necessary to ensure that changes appear in the changelog during release. Missing one of these on your PR means it won't show up in the changelog/release notes. 
 
-You can base the label you apply on the primary goal of the pr. For eg feature change will usually need to be accompanied by docs and test changes. But since the primary goal of pr is to add a feature, you will apply `kind/feature`.
+You can base the label you apply on the primary goal of the PR. For eg feature change will usually need to be accompanied by docs and test changes. But since the primary goal of pr is to add a feature, you will apply `kind/feature`.
 
 If you are creating a debug PR or are closing one for any reason (not merging it), make sure to remove the kind label from it to ensure it does not show up in the change log
 
