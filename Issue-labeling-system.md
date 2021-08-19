@@ -11,12 +11,6 @@ A `kind/*` label helps distinguish among the different kinds of issues:
 * `kind/feature` - A change that adds a new feature or deprecates/removes an existing one.
 * `kind/testing` - Any change that relates to tests or the CI
 
-Apart from issues, the use of one of the above 5 labels[kind/bug -> kind/testing] in PRs is necessary to ensure that changes appear in the changelog during release. Missing one of these on your PR means it won't show up in the changelog/release notes. 
-
-You can base the label you apply on the primary goal of the PR. For eg feature change will usually need to be accompanied by docs and test changes. But since the primary goal of pr is to add a feature, you will apply `kind/feature`.
-
-If you are creating a debug PR or are closing one for any reason (not merging it), make sure to remove the kind label from it to ensure it does not show up in the change log
-
 ## Milestones
 Milestones are set to track odo versions (both major and minor). We generally add Epics (high-level features) to the milestones so that someone interested in knowing new stuff coming to odo has to only go through a milestone to get an idea. Example milestone - [2.3](https://github.com/openshift/odo/milestone/15).
 
