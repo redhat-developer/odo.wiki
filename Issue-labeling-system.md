@@ -6,7 +6,16 @@ A `kind/*` label helps distinguish among the different kinds of issues:
 * `kind/user-story` - An Epic is broken down into various User Stories. A User Story helps explain the feature from an odo user's point of view. It can have multiple Acceptance Criteria.
 * `kind/task` - Each Acceptance Criteria of a User Story is broken down into an issue of its own called tasks. The only exception to breaking a User Story down into Tasks is when the User Story is small enough to not have only one criterion.
 * `kind/bug` - A bug is a defect in the tooling that needs to be fixed as soon as possible.
-* `kind/documentation` - An issue for adding/removing/modifying the content from [odo's website](https://odo.dev).
+* `kind/documentation` - An issue for adding/removing/modifying the content from [odo's website](https://odo.dev) or any other documentation such as README.md.
+* `kind/cleanup` - A code change that does not change any functionality such as a refactor will belong here.
+* `kind/feature` - A change that adds a new feature or deprecates/removes an existing one.
+* `kind/testing` - Any change that relates to tests or the CI
+
+Apart from issues, the use of one of the above 5 labels[kind/bug -> kind/testing] in PRs is necessary to ensure that changes appear in the changelog during release. Missing one of these on your PR means it won't show up in the changelog/release notes. 
+
+You can base the label you apply on the primary goal of the pr. For eg feature change will usually need to be accompanied by docs and test changes. But since the primary goal of pr is to add a feature, you will apply `kind/feature`.
+
+If you are creating a debug PR or are closing one for any reason (not merging it), make sure to remove the kind label from it to ensure it does not show up in the change log
 
 ## Milestones
 Milestones are set to track odo versions (both major and minor). We generally add Epics (high-level features) to the milestones so that someone interested in knowing new stuff coming to odo has to only go through a milestone to get an idea. Example milestone - [2.3](https://github.com/openshift/odo/milestone/15).
