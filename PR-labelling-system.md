@@ -6,7 +6,7 @@ The use of one of the 5 labels below is necessary to ensure that changes appear 
 * `kind/documentation` - An issue for adding/removing/modifying the content from [odo's website](https://odo.dev) or any other documentation such as README.md, or CLI documentation for the odo commands.
 * `kind/cleanup` - A code change that does not change any functionality, such as a refactor will belong here.
 * `kind/feature` - A change that adds a new feature or deprecates/removes an existing one.
-* `kind/testing` - Any change that relates to tests or the CI
+* `kind/tests` - Any change that relates to tests or the CI
 
 You can base the label you apply on the primary goal of the PR. For eg, feature change will usually need to be accompanied by docs and test changes. But since the primary goal of pr is to add a feature, you will apply `kind/feature`.
 
