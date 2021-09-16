@@ -5,4 +5,4 @@
 - [Sprint planning process](https://github.com/openshift/odo/wiki/Sprint-planning-process)
 
 ## Useful links for odo contributors
-- [odo test statistics (flakes)](https://github.com/kadel/odo-tools/blob/master/output/flake-stats.md)
+- [odo test statistics (flakes)](https://gist.github.com/anandrkskd/102d08389c61e7f7293570bf38205d3b#file-test-stats-md)
