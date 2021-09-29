@@ -1,6 +1,6 @@
 # Odo tests
 
-Deploy OCP 4.7 and Kubernetes clusters on IBM Cloud: https://github.com/feloy/odo/pull/2
+GitHub Action to deploy OCP 4.7 and Kubernetes clusters on IBM Cloud: https://github.com/feloy/odo/pull/2
 
 
 | Test                                  | GH Actions                          |
