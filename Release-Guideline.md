@@ -10,7 +10,7 @@ Making artifacts for a new release is automated within RedHat's internal CI serv
 3. Once the PR is merged create and push the new git tag for the version.
 4. Create a new release using the GitHub site (this must be a proper release and NOT a draft).
 5. Update the release description (changelog) on GitHub.
-   Run the script below to get the baseline template of release changelog and then copy and paste the content from the [Changelog.md](https://github.com/redhat-developer/odo/blob/main/Changelog.md) into appropriately marked location in generated `/tmp/changelog.md`.
+   Run the script below to get the baseline template of release changelog:
   ```shell
   export GITHUB_TOKEN=yoursupersecretgithubtoken
   ./scripts/changelog-script.sh ${PREVIOUS_VERSION} ${NEW_VERSION}
