@@ -7,9 +7,7 @@ A `kind/*` label helps distinguish among the different kinds of issues:
 * `kind/task` - Each Acceptance Criteria of a User Story is broken down into an issue of its own called tasks. The only exception to breaking a User Story down into Tasks is when the User Story is small enough to not have only one criterion.
 * `kind/bug` - A bug is a defect in the tooling that needs to be fixed as soon as possible.
 * `kind/documentation` - An issue for adding/removing/modifying the content from [odo's website](https://odo.dev) or any other documentation such as README.md.
-* `kind/cleanup` - A code change that does not change any functionality such as a refactor will belong here.
-* `kind/feature` - A change that adds a new feature or deprecates/removes an existing one.
-* `kind/testing` - Any change that relates to tests or the CI
+* `kind/feature` - A change that adds a new feature or deprecates/removes an existing one. Feature needs to be eventually broken down into an Epic or User Story
 
 ## Milestones
 Milestones are set to track odo versions (both major and minor). We generally add Epics (high-level features) to the milestones so that someone interested in knowing new stuff coming to odo has to only go through a milestone to get an idea. Example milestone - [2.3](https://github.com/openshift/odo/milestone/15).
