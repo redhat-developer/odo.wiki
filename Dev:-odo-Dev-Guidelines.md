@@ -151,9 +151,9 @@ func main() {
 
 ### Licenses
 
-odo uses [wwhrd](https://github.com/frapposelli/wwhrd) to  check license compatibility of vendor packages. The configuration for `wwhrd` is stored in [.wwhrd.yml](https://github.com/redhat-developer/odo/blob/main/.wwhrd.yml).
+odo uses [wwhrd](https://github.com/frapposelli/wwhrd) to check license compatibility of vendor packages. The configuration for `wwhrd` is stored in [.wwhrd.yml](https://github.com/redhat-developer/odo/blob/main/.wwhrd.yml).
 
-The `whitelist` section is for licenses that are always allowed. The `blacklist` section is for licenses that are never allowed and will always fail a build. Any licenses that are not explicitly mentioned come under the `exceptions` section and need to be explicitly allowed by adding the import path to the exceptions.
+The `allowlist` section is for licenses that are always allowed. The `denylist` section is for licenses that are never allowed and will always fail a build. Any licenses that are not explicitly mentioned come under the `exceptions` section and need to be explicitly allowed by adding the import path to the exceptions.
 
 More details about the license compatibility check tool can be found [here](https://github.com/frapposelli/wwhrd).
 
