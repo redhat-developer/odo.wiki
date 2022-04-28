@@ -14,14 +14,14 @@ Below steps should help you get started with contributing to this website. Note 
   $ git checkout -b <branch-name>
   ```
   
-* Website documentation is under the `website/` directory in the root of the repo, and the markdown files rendered on this website are in `docs/` directory inside that. So to make changes to these, `cd` into it:
+* Website documentation is under the `docs/website/` directory in the root of the repo, and the markdown files rendered on this website are in `docs/` directory inside that. So to make changes to these, `cd` into it:
   ```shell
   $ cd docs/website/docs
   ```
   
 * Make the changes you want to propose to the documentation. 
   
-* To see how your proposed change will look like on the website, you can run local instance of this website on your system. To do this, run below command from `website/docs` directory:
+* To see how your proposed change will look like on the website, you can run local instance of this website on your system. To do this, run below command from `docs/website/docs` directory:
   ```shell
   # if you are doing it for the first time
   $ npm install # this command installs dependencies required to create the website
