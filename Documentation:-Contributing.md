@@ -16,7 +16,7 @@ Below steps should help you get started with contributing to this website. Note 
   
 * Website documentation is under the `website/` directory in the root of the repo, and the markdown files rendered on this website are in `docs/` directory inside that. So to make changes to these, `cd` into it:
   ```shell
-  $ cd website/docs
+  $ cd docs/website/docs
   ```
   
 * Make the changes you want to propose to the documentation. 
