@@ -30,7 +30,7 @@ The codebase strives to be organized as follows:
 - business layer that defines abstractions of the domain. Think of this as a library that could potentially get consumed by other tools, like any other application
 - CLI layer that defines the UI
 
-TODO Add high-level picture here
+[[https://github.com/rm3l/odo/blob/wiki_resources/docs/resources/layers_arch.png|alt=layers]]
 
 ### Output in business layer
 Guideline Identifier: `Layers_OutputInBusinessLayer`
