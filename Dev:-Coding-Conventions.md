@@ -2100,6 +2100,7 @@ Dependencies, whether internal or external, should ideally be kept to the minimu
 
 ### External Dependencies
 Guideline Identifier: `Dependencies_External`
+
 The introduction of a new dependency should be argued in the Pull Request. Reviewers and maintainers should ensure new dependencies’ security status and license compatibility. This is enforced with [`wwhrd`](https://github.com/frapposelli/wwhrd) - see https://github.com/redhat-developer/odo/wiki/Dev:-odo-Dev-Guidelines#licenses
 
 Also, we should make sure that if a dependency is removed, it would never be introduced again, by updating the `golang-ci.yaml` configuration.
