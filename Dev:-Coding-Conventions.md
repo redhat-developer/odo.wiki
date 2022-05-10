@@ -17,6 +17,7 @@ The guidelines below are mostly extracted from the following popular conventions
 Guideline Identifier: `Validation`
 
 All code should be error-free when run through our validation tools, via the following command: `make validate`.
+
 This is already enforced in CI, but think about running this frequently, as a personal habit.
 
 ## Separate layers
