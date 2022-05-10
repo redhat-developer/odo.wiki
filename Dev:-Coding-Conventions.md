@@ -65,8 +65,9 @@ type Handler struct {
   // ...
 }
 
-func (h *Handler) ServeHTTP(w http.ResponseWriter, r *http.Request) {
-  ...
+func (h *Handler) ServeHTTP(
+    w http.ResponseWriter, r *http.Request) {
+    // ...
 }
 ```
 
@@ -79,8 +80,9 @@ type Handler struct {
 
 var _ http.Handler = (*Handler)(nil)
 
-func (h *Handler) ServeHTTP(w http.ResponseWriter, r *http.Request) {
-  // ...
+func (h *Handler) ServeHTTP(
+    w http.ResponseWriter, r *http.Request) {
+    // ...
 }
 ```
 
@@ -234,7 +236,8 @@ func (d *Driver) SetTrips(trips []Trip) {
 trips := ...
 d1.SetTrips(trips)
 
-// We can now modify trips[0] without affecting d1.trips.
+// We can now modify trips[0]
+// without affecting d1.trips.
 trips[0] = ...
 ```
 
@@ -270,8 +273,9 @@ func (s *Stats) Snapshot() map[string]int {
   return s.counters
 }
 
-// snapshot is no longer protected by the mutex, so any
-// access to the snapshot is subject to data races.
+// snapshot is no longer protected by the mutex,
+// so any access to the snapshot is subject to
+// data races.
 snapshot := stats.Snapshot()
 ```
 
@@ -324,7 +328,8 @@ p.Unlock()
 
 return newCount
 
-// easy to miss unlocks due to multiple returns
+// easy to miss unlocks
+// due to multiple returns
 ```
 
 </td><td>
@@ -468,7 +473,8 @@ func isActive(now, start, stop int) bool {
 
 ```go
 func isActive(now, start, stop time.Time) bool {
-  return (start.Before(now) || start.Equal(now)) && now.Before(stop)
+  return (start.Before(now) || start.Equal(now)) &&
+      now.Before(stop)
 }
 ```
 
@@ -2375,8 +2381,8 @@ func F() string { return "A" }
 
 ```go
 var _s = F()
-// Since F already states that it returns a string, we don't need to specify
-// the type again.
+// Since F already states that it returns a string,
+// we don't need to specify the type again.
 
 func F() string { return "A" }
 ```
@@ -2542,7 +2548,8 @@ type countingWriteCloser struct {
     count int
 }
 
-func (w *countingWriteCloser) Write(bs []byte) (int, error) {
+func (w *countingWriteCloser) Write(
+    bs []byte) (int, error) {
     w.count += len(bs)
     return w.WriteCloser.Write(bs)
 }
@@ -2553,7 +2560,8 @@ func (w *countingWriteCloser) Write(bs []byte) (int, error) {
 
 ```go
 type Book struct {
-    // Bad: pointer changes zero value usefulness
+    // Bad: pointer changes zero value
+    // usefulness
     io.ReadWriter
 
     // other fields
@@ -3693,17 +3701,48 @@ It will then get invoked at a given point in time with the appropriate arguments
 <tr><td>
 
 ```go
-package business
+// package business
+
 func DoSomething(s string) error {
-  // The business logic here knows best how to construct a Devfile object from s
+  // The business logic here knows best
+  // how to construct a Devfile object from s
   devfile := getDevfile(s)
-  // Business logic should not print anything. This should be the responsibility of the CLI layer
+  // Business logic should not print anything here.
+  // This should be the responsibility of the CLI layer
   fmt.Printf("this is the Devfile: %v\n", devfile)
   return nil
 }
+```
 
-—----
-package cli
+</td><td>
+
+```go
+// package business
+
+type MyHandler func(Devfile) error
+
+func DoSomething(s string, h MyHandler) error {
+  // The business logic here knows best
+  // how to construct a Devfile object from s
+  devfile := getDevfile(s)
+  // Do something then invoke the supplied
+  // handler with the right Devfile object
+  // 
+  // Note that we are passing a Handler,
+  // but since we know that we are just printing,
+  // another valid strategy could be to
+  // accept an `io.Writer` instead.
+  // The handler/callback approach here
+  // provides more flexibility to the callers.
+  return h(devfile)
+}
+```
+</td></tr>
+
+<tr><td>
+
+```go
+// package cli
 
 func handleCLI() error {
   //assuming os.Args length has been validated
@@ -3715,37 +3754,25 @@ func handleCLI() error {
 </td><td>
 
 ```go
-package business
-
-type MyHandler func(Devfile) error
-
-func DoSomething(s string, h MyHandler) error {
-  // The business logic here knows best how to construct a Devfile object from s
-  devfile := getDevfile(s)
-  // Do something then invoke the supplied handler with the right Devfile object
-  // 
-  // Note that we are passing a Handler, but since we know that we are just printing,
-  // another valid strategy could have been to accept an `io.Writer` instead.
-  // The handler/callback approach here provides more flexibility to the callers.
-  return h(devfile)
-}
-
-—----
-package cli
+// package cli
 
 func handleCLI() error {
   //validate os.Args length before
   business.DoSomething(os.Args[1],
     func(devfile Devfile) error {
         //This handler just needs a Devfile.
-		//It does not need to worry about how it is constructed.
-		//It just knows that it will get called at a given time with a Devfile object
+	//It does not need to worry about
+        //how it is constructed.
+	//It just knows that it will get called
+        //at a given time with a Devfile object
         fmt.Printf("this is the Devfile: %v\n", devfile)
         return nil
     })
 }
 ```
+
 </td></tr>
+
 </tbody></table>
 
 # Enforcing coding conventions
