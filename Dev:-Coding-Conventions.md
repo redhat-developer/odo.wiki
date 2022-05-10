@@ -3805,35 +3805,35 @@ Feel free to propose a new rule by following the process outlined below:
 
 Note: check that automatic linters are able provide a way to purposely ignore rules if needed, e.g., via a comment in the code, a configuration file, ...
 
-- [ ] Layers_OutputInBusinessLayer
+- [ ] [Layers_OutputInBusinessLayer](https://github.com/redhat-developer/odo/wiki/Dev:-Coding-Conventions#output-in-business-layer)
   - by detecting usage of os.Stdout in packages other than CLI
-- [ ] Layers_CLIImportInBusiness
+- [ ] [Layers_CLIImportInBusiness](https://github.com/redhat-developer/odo/wiki/Dev:-Coding-Conventions#do-not-import-cli-layer-packages-in-business-layer)
   - by detecting imports in packages other than CLI
-- [ ] ChannelSizeIsOneOrNone ?
+- [ ] [ChannelSizeIsOneOrNone](https://github.com/redhat-developer/odo/wiki/Dev:-Coding-Conventions#channel-size-is-one-or-none)
   - partially with `go vet` for `os.Signal` use, to avoid losing signals if the channel is unbuffered
-- [ ] StartEnumsAtOne
+- [ ] [StartEnumsAtOne](https://github.com/redhat-developer/odo/wiki/Dev:-Coding-Conventions#start-enums-at-one)
   - by detecting such assignments ` = iota`
-- [ ] Errors_ErrorTypes, Errors_ErrorWrapping
+- [ ] [Errors_ErrorTypes](https://github.com/redhat-developer/odo/wiki/Dev:-Coding-Conventions#error-types), [Errors_ErrorWrapping](https://github.com/redhat-developer/odo/wiki/Dev:-Coding-Conventions#error-wrapping)
   - with golangci-lint linters: errorlint, goerr113
-- [ ] Errors_CheckingErrorTypes
+- [ ] [Errors_CheckingErrorTypes](https://github.com/redhat-developer/odo/wiki/Dev:-Coding-Conventions#checking-error-types)
   - golangci-lint linters (already enabled): errcheck
-- [ ] Errors_ErrorNaming
+- [ ] [Errors_ErrorNaming](https://github.com/redhat-developer/odo/wiki/Dev:-Coding-Conventions#error-naming)
   - golangci-lint linters: errname
-- [ ] TypeAssertions
+- [ ] [TypeAssertions](https://github.com/redhat-developer/odo/wiki/Dev:-Coding-Conventions#handle-type-assertions)
   - golangci-lint linters: forcetypeassert
-- [ ] DependencyInjectionOverMutableGlobals
+- [ ] [DependencyInjectionOverMutableGlobals](https://github.com/redhat-developer/odo/wiki/Dev:-Coding-Conventions#favor-dependency-injection-over-mutable-globals)
   - golangci-lint linters: gochecknoglobals
-- [ ] BuiltInNames
+- [ ] [BuiltInNames](https://github.com/redhat-developer/odo/wiki/Dev:-Coding-Conventions#avoid-using-built-in-names)
   - golangci-lint linters: revive (via [redefines-builtin-id](https://github.com/mgechev/revive/blob/master/RULES_DESCRIPTIONS.md#redefines-builtin-id))
-- [ ] Init
+- [ ] [Init](https://github.com/redhat-developer/odo/wiki/Dev:-Coding-Conventions#avoid-init)
   - golangci-lint linters: gochecknoinits
-- [ ] FieldTagsInMarshaledStructs
+- [ ] [FieldTagsInMarshaledStructs](https://github.com/redhat-developer/odo/wiki/Dev:-Coding-Conventions#use-field-tags-in-marshaled-structs)
   - golangci-lint linters: tagliatelle, errchkjson
-- [ ] GlobalVariables
+- [ ] [GlobalVariables](https://github.com/redhat-developer/odo/wiki/Dev:-Coding-Conventions#avoid-global-variables-even-in-packages)
   - golangci-lint linters: gochecknoglobals
-- [ ] OverlyLongLines
+- [ ] [OverlyLongLines](https://github.com/redhat-developer/odo/wiki/Dev:-Coding-Conventions#avoid-overly-long-lines)
   - golangci-lint lintes: lll
-- [ ] GroupOrdering
-  - goimports applies this by putting standard library packages first. But it should be possible to configure it differently. Or check gosimports: https://github.com/rinchsan/gosimports
+- [ ] [GroupOrdering](https://github.com/redhat-developer/odo/wiki/Dev:-Coding-Conventions#import-group-ordering)
+  - goimports applies this by putting standard library packages first. But it should be possible to configure it differently. Or check [gosimports](https://github.com/rinchsan/gosimports)
 
 _To be continued..._
