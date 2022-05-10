@@ -3797,3 +3797,42 @@ Feel free to propose a new rule by following the process outlined below:
 - If it gets accepted, add it to this guide
 - Fix all potential issues related to that new rule in the existing code
 - If possible, let's discuss a way to automatically enforce this rule, e.g., by creating/using a `golangci-lint` rule to detect and prevent regressions
+
+***
+
+# Rules that can be enforced automatically
+
+Note: check that automatic linters are able provide a way to purposely ignore rules if needed, e.g., via a comment in the code, a configuration file, ...
+
+- [ ] Layers_OutputInBusinessLayer
+  - by detecting usage of os.Stdout in packages other than CLI
+- [ ] Layers_CLIImportInBusiness
+  - by detecting imports in packages other than CLI
+- [ ] ChannelSizeIsOneOrNone ?
+  - partially with `go vet` for `os.Signal` use, to avoid losing signals if the channel is unbuffered
+- [ ] StartEnumsAtOne
+  - by detecting such assignments ` = iota`
+- [ ] Errors_ErrorTypes, Errors_ErrorWrapping
+  - with golangci-lint linters: errorlint, goerr113
+- [ ] Errors_CheckingErrorTypes
+  - golangci-lint linters (already enabled): errcheck
+- [ ] Errors_ErrorNaming
+  - golangci-lint linters: errname
+- [ ] TypeAssertions
+  - golangci-lint linters: forcetypeassert
+- [ ] DependencyInjectionOverMutableGlobals
+  - golangci-lint linters: gochecknoglobals
+- [ ] BuiltInNames
+  - golangci-lint linters: revive (via [redefines-builtin-id](https://github.com/mgechev/revive/blob/master/RULES_DESCRIPTIONS.md#redefines-builtin-id))
+- [ ] Init
+  - golangci-lint linters: gochecknoinits
+- [ ] FieldTagsInMarshaledStructs
+  - golangci-lint linters: tagliatelle, errchkjson
+- [ ] GlobalVariables
+  - golangci-lint linters: gochecknoglobals
+- [ ] OverlyLongLines
+  - golangci-lint lintes: lll
+- [ ] GroupOrdering
+  - goimports applies this by putting standard library packages first. But it should be possible to configure it differently. Or check gosimports: https://github.com/rinchsan/gosimports
+
+_To be continued..._
