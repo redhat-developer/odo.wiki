@@ -3707,9 +3707,12 @@ func DoSomething(s string) error {
   // The business logic here knows best
   // how to construct a Devfile object from s
   devfile := getDevfile(s)
-  // Business logic should not print anything here.
-  // This should be the responsibility of the CLI layer
-  fmt.Printf("this is the Devfile: %v\n", devfile)
+  // Business logic should not print anything
+  // here.
+  // This should be the responsibility of
+  // the CLI layer
+  fmt.Printf("this is the Devfile: %v\n",
+      devfile)
   return nil
 }
 ```
@@ -3765,7 +3768,8 @@ func handleCLI() error {
         //how it is constructed.
 	//It just knows that it will get called
         //at a given time with a Devfile object
-        fmt.Printf("this is the Devfile: %v\n", devfile)
+        fmt.Printf("this is the Devfile: %v\n",
+            devfile)
         return nil
     })
 }
