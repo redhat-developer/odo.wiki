@@ -3806,7 +3806,7 @@ Feel free to propose a new rule by following the process outlined below:
 Note: check that automatic linters are able provide a way to purposely ignore rules if needed, e.g., via a comment in the code, a configuration file, ...
 
 - [ ] [Layers_OutputInBusinessLayer](https://github.com/redhat-developer/odo/wiki/Dev:-Coding-Conventions#output-in-business-layer)
-  - by detecting usage of os.Stdout in packages other than CLI
+  - by detecting usage of os.Stdout, fmt.* in packages other than CLI
 - [ ] [Layers_CLIImportInBusiness](https://github.com/redhat-developer/odo/wiki/Dev:-Coding-Conventions#do-not-import-cli-layer-packages-in-business-layer)
   - by detecting imports in packages other than CLI
 - [ ] [ChannelSizeIsOneOrNone](https://github.com/redhat-developer/odo/wiki/Dev:-Coding-Conventions#channel-size-is-one-or-none)
