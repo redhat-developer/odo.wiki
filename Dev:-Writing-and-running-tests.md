@@ -6,9 +6,9 @@
 
 ### Setting up test environment
 
-Requires *Go 1.16* and *Ginkgo latest version*.
+Requires *Go 1.17* and *Ginkgo 1.16*.
 
-Testing happens with the above version. Developers are advised to stick to this version if they can but there is no compulsion on Go version.
+Testing happens with the above versions. Developers are advised to stick to this version if they can but there is no compulsion on Go version.
 
 We use unit, integration and e2e (End to end) tests.
 Run `make goget-tools` target to set up the integration test environment. Unit tests do not require any precondition.   
@@ -44,6 +44,9 @@ Similarly, a 4.x cluster needs to be configured before launching the tests again
 For **ppc64le arch**, run `make configure-installer-tests-cluster-ppc64le` to configure the test environment.
 
 For **s390x arch**, run `make configure-installer-tests-cluster-s390x` to configure the test environment.
+
+### Guidelines for writing tests
+See the [Testing](https://github.com/redhat-developer/odo/wiki/Dev:-Coding-Conventions#testing) section in the Coding Conventions page: https://github.com/redhat-developer/odo/wiki/Dev:-Coding-Conventions#testing
 
 ### Unit tests
 
