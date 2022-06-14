@@ -387,7 +387,7 @@ c := make(chan int)
 ## Start Enums at One
 Guideline Identifier: `StartEnumsAtOne`
 
-The standard way of introducing enumerations in Go is to declare a custom type and a const group with iota. Since variables have a 0 default value, you should usually start your enums on a non-zero value.
+The standard way of introducing enumerations in Go is to declare a custom type and a const group with `iota`. Since variables have a 0 default value, you should usually start your enums on a non-zero value.
 
 <table>
 <thead><tr><th>Not Recommended</th><th>Good</th></tr></thead>
@@ -422,6 +422,21 @@ const (
 
 </td></tr>
 </tbody></table>
+
+Another common pattern that achieves the same result (starting enums at one) is to assign the first `iota` value in the constant block to a `_` or to a constant that indicates the value is invalid:
+
+```go
+type Operation int
+
+const (
+  _ Operation = iota
+  Add
+  Subtract
+  Multiply
+)
+
+// Add=1, Subtract=2, Multiply=3
+```
 
 There are cases where using the zero value makes sense, for example when the zero value case is the desirable default behavior.
 
