@@ -29,6 +29,7 @@ Below steps should help you get started with contributing to this website. Note 
   $ npm run start
   ```
   
+  In case you face any errors with the development environment, consider deleting the `node_modules` directory, and run the above commands again.
 * When you are happy with the changes, push it to your fork:
   ```shell
   $ git add <your-changed-files>
