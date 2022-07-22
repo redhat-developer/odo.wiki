@@ -9,10 +9,10 @@ Making artifacts for a new release is automated within RedHat's internal CI serv
 2. Merge the above PR.
 3. Once the PR is merged create and push the new git tag for the version.
 4. Create a new release using the GitHub site (this must be a proper release and NOT a draft).
-5. Update the release description (changelog) on GitHub.
+5. Update the release description (changelog) on GitHub. For this, you will need a personal access token from GitHub (to overcome potential rate limit issues). If not already done, [generate a GitHub personal access token](https://github.com/settings/tokens/new?description=odo%20changelog%20generator), and note the token. You don't need to select any special scope.
    Run the script below to get the baseline template of release changelog:
   ```shell
-  export GITHUB_TOKEN=yoursupersecretgithubtoken
+  export GITHUB_TOKEN="<personal_access_token_generated_before>"
   ./scripts/changelog-script.sh ${PREVIOUS_VERSION} ${NEW_VERSION}
   ```
 6. Update the Homebrew package:
