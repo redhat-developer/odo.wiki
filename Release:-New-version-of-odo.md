@@ -7,19 +7,20 @@ Making artifacts for a new release is automated within RedHat's internal CI serv
   - [Dockerfile.rhel](https://github.com/redhat-developer/odo/blob/main/Dockerfile.rhel)
   - [scripts/rpm-prepare.sh](https://github.com/redhat-developer/odo/blob/main/scripts/rpm-prepare.sh)
 2. Merge the above PR.
-3. Once the PR is merged create and push the new git tag for the version.
-4. Create a new release using the GitHub site (this must be a proper release and NOT a draft).
-5. Update the release description (changelog) on GitHub. For this, you will need a personal access token from GitHub (to overcome potential rate limit issues). If not already done, [generate a GitHub personal access token](https://github.com/settings/tokens/new?description=odo%20changelog%20generator), and note the token. You don't need to select any special scope.
+3. Once the PR is merged, [create a new GitHub release](https://github.com/redhat-developer/odo/releases/new), by choosing the new tag name. Doing so will create and push the new Git tag for the version.
+4. Update the release description (changelog) on GitHub. For this, you will need a personal access token from GitHub (to overcome potential rate limit issues). If not already done, [generate a GitHub personal access token](https://github.com/settings/tokens/new?description=odo%20changelog%20generator), and note the token. You don't need to select any special scope.
    Run the script below to get the baseline template of release changelog:
   ```shell
-  export GITHUB_TOKEN="<personal_access_token_generated_before>"
-  ./scripts/changelog-script.sh ${PREVIOUS_VERSION} ${NEW_VERSION}
+  GITHUB_TOKEN="<personal_access_token_generated_before>" \
+    ./scripts/changelog-script.sh ${PREVIOUS_VERSION} ${NEW_VERSION}
   ```
+5. This generates a `./release-changelog.md` file in the repo. You will need to include the content of this file in the description of the GitHub release. You might need to manually review the generated changelog file.
+
 6. Update the Homebrew package:
-  1. Check commit id for the released tag `git show-ref v0.0.1`
-  2. Create a PR to update `:tag` and `:revision` in the [odo.rb](https://github.com/kadel/homebrew-odo/blob/master/Formula/odo.rb) file in [kadel/homebrew-odo](https://github.com/kadel/homebrew-odo).
-  3. Create a PR and update the file `build/VERSION` with the  latest version number.
-  4. Create a blog post! Follow the [template.md](https://github.com/redhat-developer/odo/blob/main/RELEASE_TEMPLATE.md) file and push it to the website; learn how to push to the website [here](docs.md).
-  5. After the blog post, ideally the CHANGELOG in the release should be the same as the blog post. This is an example of a good release changelog: <https://github.com/redhat-developer/odo/releases/tag/v2.0.0>
-  6. Add the built site (including the blog post) to the release with `site.tar.gz` using the [bundling the site for releases](https://github.com/redhat-developer/odo/tree/gh-pages#bundling-the-site-for-releases) guide.
+  * Check the commit ID for the released tag, e.g.: `git show-ref v3.0.0`
+  * Create a PR to update the `odo-dev` formula in [Homebrew/homebrew-core](https://github.com/Homebrew/homebrew-core) repo (mainly `:tag` and `:revision` fields in [odo.rb](https://github.com/Homebrew/homebrew-core/blob/master/Formula/odo-dev.rb)).
+
+7. Create a PR to update the [`build/VERSION`](https://github.com/redhat-developer/odo/blob/main/build/VERSION) file with the latest version number.
+8. Create a blog post and push it to the website; learn how to push to the website [here](https://github.com/redhat-developer/odo/wiki/Documentation:-Contributing).
+9. After the blog post, ideally the CHANGELOG in the release should be the same as the blog post. This is an example of a good release changelog: <https://github.com/redhat-developer/odo/releases/tag/v2.0.0>
 
