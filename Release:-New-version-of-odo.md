@@ -21,6 +21,6 @@ Making artifacts for a new release is automated within RedHat's internal CI serv
   * Create a PR to update the `odo-dev` formula in [Homebrew/homebrew-core](https://github.com/Homebrew/homebrew-core) repo (mainly `:tag` and `:revision` fields in [odo.rb](https://github.com/Homebrew/homebrew-core/blob/master/Formula/odo-dev.rb)).
 
 7. Create a PR to update the [`build/VERSION`](https://github.com/redhat-developer/odo/blob/main/build/VERSION) file with the latest version number.
-8. Create a blog post and push it to the website; learn how to push to the website [here](https://github.com/redhat-developer/odo/wiki/Documentation:-Contributing).
+8. Create a PR with a blog post. See [this wiki page](https://github.com/redhat-developer/odo/wiki/Documentation:-Contributing). If needed, update the versions labels in the [`docusaurus.config.js` file](https://github.com/redhat-developer/odo/blob/main/docs/website/docusaurus.config.js#L133-L145) 
 9. After the blog post, ideally the CHANGELOG in the release should be the same as the blog post. This is an example of a good release changelog: <https://github.com/redhat-developer/odo/releases/tag/v2.0.0>
 
