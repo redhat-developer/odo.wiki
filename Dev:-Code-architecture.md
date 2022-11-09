@@ -64,6 +64,9 @@ Values defining the context on which `odo` is executed are stored in the context
 - The content of the Devfile used, with `GetDevfileObj(ctx)`,
 - The name of the Devfile component, with `GetComponentName(ctx)`.
 
+These values are available when a specific command is executed, from the `ctx` parameter passed to the `Complete`, `Validate` and `Run` methods of the command.
+
+These values are **not** available when defining the odo commands and flags.
 
 # Dependency Injection
 
