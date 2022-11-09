@@ -74,6 +74,22 @@ These values are stored into the context only if they make sense for the execute
 - Namespace is stored only in the context if the KUBERNETES dependency is requested. 
 - Working directory, Devfile path, defile content and component name are stored in the context if the FILESYSTEM dependency is requested.
 
+## Common flags
+
+Some flags are common to several commands. The values of these flags are stored in the context, and are accessible with specific functions from the `pkg/odo/commonflags/context` package. 
+
+- If JSON output is requested with `-o json` flag, accessible with `IsJsonOutput(ctx)`,
+- Which platform is targeted with `--run-on *platform*`, accessible with `GetRunOn(ctx)`,
+- Which variables are passed with `--var` and/or `--var-file` flags, accessible with `GetVariables(ctx)`.
+
+These values are available when a specific command is executed, from the `ctx` parameter passed to the `Complete`, `Validate` and `Run` methods of the command.
+
+These values are **not** available when defining the odo commands and flags.
+
+These values are stored into the context only if they make sense for the executed command, based on the dependencies declared for the command using `clientset.Add`:
+
+- Variables are stored only if FILESYSTEM dependency is requested.
+
 # Dependency Injection
 
 [TODO]
