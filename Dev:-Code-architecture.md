@@ -60,14 +60,19 @@ Values defining the context on which `odo` is executed are stored in the context
 
 - Application name (always `"app"` for now), with `GetApplication(ctx)`,
 - Directory on which odo is executed, with `GetWorkingDirectory(ctx)`,
-- Path of the devfile used, with `GetDevfilePath(ctx)`,
-- The content of the Devfile used, with `GetDevfileObj(ctx)`,
-- The name of the Devfile component, with `GetComponentName(ctx)`.
-- The current namespace of the Kubernetes/Openshift cluster, with `GetNamespace(ctx)`
+- Path of the devfile found in the working directory, with `GetDevfilePath(ctx)`,
+- The content of the Devfile found in the working directory, with `GetDevfileObj(ctx)`,
+- The name of the Devfile component (based on Devfile metadata name or, if not defined, the current directory name), with `GetComponentName(ctx)`,
+- The current namespace of the Kubernetes/Openshift cluster, with `GetNamespace(ctx)`.
 
 These values are available when a specific command is executed, from the `ctx` parameter passed to the `Complete`, `Validate` and `Run` methods of the command.
 
 These values are **not** available when defining the odo commands and flags.
+
+These values are stored into the context only if they make sense for the executed command, based on the dependencies declared for the command using `clientset.Add`:
+
+- Namespace is stored only in the context if the KUBERNETES dependency is requested. 
+- Working directory, Devfile path, defile content and component name are stored in the context if the FILESYSTEM dependency is requested.
 
 # Dependency Injection
 
