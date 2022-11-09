@@ -63,6 +63,7 @@ Values defining the context on which `odo` is executed are stored in the context
 - Path of the devfile used, with `GetDevfilePath(ctx)`,
 - The content of the Devfile used, with `GetDevfileObj(ctx)`,
 - The name of the Devfile component, with `GetComponentName(ctx)`.
+- The current namespace of the Kubernetes/Openshift cluster, with `GetNamespace(ctx)`
 
 These values are available when a specific command is executed, from the `ctx` parameter passed to the `Complete`, `Validate` and `Run` methods of the command.
 
