@@ -49,6 +49,20 @@ For example, to get the value of the `PODMAN_CMD` environment variable, or `"pod
 podmanCmd := pointer.StringDeref(envcontext.GetEnvConfig(ctx).PodmanCmd, "podman")
 ```
 
+These values being injected in the context before calling the `NewCmdOdo(ctx, ...)` function, they are available
+when defining the odo commands and flags. 
+
+These values are also available when a specific command is executed, from the `ctx` parameter passed to the `Complete`, `Validate` and `Run` methods of the command.
+
+## Context of odo execution
+
+Values defining the context on which `odo` is executed are stored in the context, and are accessible with specific functions from the `pkg/odo/context` package:
+
+- Application name (always `"app"` for now), with `GetApplication(ctx)`,
+- Directory on which odo is executed, with `GetWorkingDirectory(ctx)`,
+- Path of the devfile used, with `GetDevfilePath(ctx)`,
+- The content of the Devfile used, with `GetDevfileObj(ctx)`,
+- The name of the Devfile component, with `GetComponentName(ctx)`.
 
 
 # Dependency Injection
