@@ -36,7 +36,7 @@ scontext.SetComponentType(ctx, component.GetComponentTypeFromDevfileMetadata(dev
 
 At the end of the execution of a command, the telemetry data is collected and sent, using the `odo telemetry` command as sub-process (see the use of the function `startTelemetry` in `genericclioptions.GenericRun`).
 
-## Configuration based on environment vavriables
+## Configuration based on environment variables
 
 `odo` accepts some environment variables to configure its behaviour. 
 
