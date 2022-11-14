@@ -34,7 +34,7 @@ For example, the CLI layer for the `odo dev` command uses this code to set the c
 scontext.SetComponentType(ctx, component.GetComponentTypeFromDevfileMetadata(devFileObj.Data.GetMetadata()))
 ```
 
-At the end of the execution of a command, the telemetry data is collected and sent, using the `odo telemetry` command as sub-process.
+At the end of the execution of a command, the telemetry data is collected and sent, using the `odo telemetry` command as sub-process (see the use of the function `startTelemetry` in `genericclioptions.GenericRun`).
 
 ## Configuration based on environment vavriables
 
@@ -67,9 +67,9 @@ Values defining the context on which `odo` is executed are stored in the context
 - The name of the Devfile component (based on Devfile metadata name or, if not defined, the current directory name), with `GetComponentName(ctx)`,
 - The current namespace of the Kubernetes/Openshift cluster, with `GetNamespace(ctx)`.
 
-These values are available when a specific command is executed, from the `ctx` parameter passed to the `Complete`, `Validate` and `Run` methods of the command.
-
-These values are **not** available when defining the odo commands and flags.
+These values are set in `genericclioptions.GenericRun`, and so:
+- they are available when a specific command is executed, from the `ctx` parameter passed to the `Complete`, `Validate` and `Run` methods of the command.
+- they are **not** available when defining the odo commands and flags.
 
 These values are stored into the context only if they make sense for the executed command, based on the dependencies declared for the command using `clientset.Add`:
 
@@ -84,9 +84,9 @@ Some flags are common to several commands. The values of these flags are stored 
 - Which platform is targeted with `--run-on *platform*`, accessible with `GetRunOn(ctx)`,
 - Which variables are passed with `--var` and/or `--var-file` flags, accessible with `GetVariables(ctx)`.
 
-These values are available when a specific command is executed, from the `ctx` parameter passed to the `Complete`, `Validate` and `Run` methods of the command.
-
-These values are **not** available when defining the odo commands and flags.
+These values are set in `genericclioptions.GenericRun`, and so:
+- they are available when a specific command is executed, from the `ctx` parameter passed to the `Complete`, `Validate` and `Run` methods of the command.
+- they are **not** available when defining the odo commands and flags.
 
 These values are stored into the context only if they make sense for the executed command, based on the dependencies declared for the command using `clientset.Add`:
 
