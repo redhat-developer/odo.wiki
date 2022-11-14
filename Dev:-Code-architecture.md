@@ -34,6 +34,8 @@ For example, the CLI layer for the `odo dev` command uses this code to set the c
 scontext.SetComponentType(ctx, component.GetComponentTypeFromDevfileMetadata(devFileObj.Data.GetMetadata()))
 ```
 
+At the end of the execution of a command, the telemetry data is collected and sent, using the `odo telemetry` command as sub-process.
+
 ## Configuration based on environment vavriables
 
 `odo` accepts some environment variables to configure its behaviour. 
