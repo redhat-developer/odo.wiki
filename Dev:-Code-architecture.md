@@ -2,7 +2,7 @@
 
 A go [`context`](https://pkg.go.dev/context) is created at the very beginning of the execution of the go program, and is transmitted to the whole program.
 
-```
+```go
 import (
 	"context"
 
@@ -30,7 +30,7 @@ CLI and business layers can use functions provided by the `pkg/segment/context` 
 
 For example, the CLI layer for the `odo dev` command uses this code to set the component type to be sent to the telemetry:
 
-```
+```go
 scontext.SetComponentType(ctx, component.GetComponentTypeFromDevfileMetadata(devFileObj.Data.GetMetadata()))
 ```
 
@@ -45,7 +45,7 @@ and points to the value of the variable, when defined.
 
 For example, to get the value of the `PODMAN_CMD` environment variable, or `"podman"` if the environment variable is not defined:
 
-```
+```go
 podmanCmd := pointer.StringDeref(envcontext.GetEnvConfig(ctx).PodmanCmd, "podman")
 ```
 
