@@ -7,7 +7,8 @@ Rules:
 - Issues can have multiple `area/*` labels
 
 ## Kind
-A `kind/*` label helps distinguish among the different kinds or types of an issue:
+We use `kind/*`labels to categorize and organize issues and pull requests based on their nature or type.
+One issue or PR can have only one `kind/` label.
 * `kind/epic` - Big user story that needs to be broken down. Epics group together bugs, stories, and tasks to show the progress of a larger effort. It usually represents a significant deliverable, such as a new capability or experience.
 * `kind/user-story` - Smallest unit of work that needs to be done and is end user-facing. It helps explain the feature from an odo user's point of view. User story issues should also contain a list of Acceptance criteria that helps identity what it means to complete this user story. 
 * `kind/task` - Unit of work that needs to be accomplished but is not end-user facing.
@@ -16,6 +17,7 @@ A `kind/*` label helps distinguish among the different kinds or types of an issu
 
 ## Area
 `area/*` labels are used to categorize issues or pull requests based on the specific area of the project.
+One issue or PR can have multiple `area/` labels.
 * `area/testing` - Issues or PRs  related to testing, Quality Assurance or Quality Engineering
 * `area/dependency` - Issues or PRs related to dependency changes. This label is also used on all @dependabot PRs
 * `area/licensing` - Issues or PRs related to licensing
