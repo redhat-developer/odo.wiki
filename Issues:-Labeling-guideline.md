@@ -13,7 +13,7 @@ One issue or PR can have only one `kind/` label.
 * `kind/user-story` - Smallest unit of work that needs to be done and is end user-facing. It helps explain the feature from an odo user's point of view. User story issues should also contain a list of Acceptance criteria that helps identity what it means to complete this user story. 
 * `kind/task` - Unit of work that needs to be accomplished but is not end-user facing.
 * `kind/bug` - A bug is a problem that negatively effects one or more functions.
-* `kind/feature-request` - A request directly filed by a user. Feature Requests come from the user and the scope and size may not be clear. Feature Requests must be groomed into User story or Task before they can be worked on.
+* `kind/feature` - A request directly filed by a user. Feature Requests come from the user and the scope and size may not be clear. Feature Requests must be groomed into User story or Task before they can be worked on.
 
 ## Area
 `area/*` labels are used to categorize issues or pull requests based on the specific area of the project.
