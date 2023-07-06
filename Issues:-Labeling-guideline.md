@@ -33,8 +33,10 @@ One issue or PR can have multiple `area/` labels.
 * `area/outerloop` - Issues or PRs related to outerloop.
 * `area/telemetry` - Issues or PRs related to telemetry or metrics collection.
 * `area/dev` - Issues or PRs related to `odo dev` command
+* `area/analyze` - Issues or PRs related to `odo analyze` command or Alizer
 * `area/init` - Issues or PRs related to `odo init` command
 * `area/log` - Issues or PRs related to `odo logs` command
+* `area/describe-component` - Issues or PRs related to `odo describe component` command
 * `area/documentation` - Issues or PRs related to documentation or odo.dev website.
 * `area/refactoring` - Issues or PRs related to code refactoring
 * `area/binding` - Issues or PRs related to `odo add binding` command or Service Binding Operator
