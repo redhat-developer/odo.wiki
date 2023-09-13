@@ -94,4 +94,9 @@ These values are stored into the context only if they make sense for the execute
 
 # Dependency Injection
 
-[TODO]
+A dependency injection system gives access to modules by the commands. A command needs to register the modules it needs to access with the function `clientset.Add`. 
+
+The dependency injection system is implemented in `pkg/odo/genericclioptions/clientset`. Modules are registered there, as well as dependencies between modules (a module can declare it needs access to other modules).
+
+The dependency injection system creates at startup one (and only one) instance of each module needed by the invoked command, directly or indirectly, and injects these dependencies into the command (using the SetClientset method) and the modules (using the helper function `NewClient(deps …)` provided by each module).
+
